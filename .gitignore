@@ -1,0 +1,35 @@
+# Data (too large for git)
+data/raw/
+data/processed/
+
+# Models
+models/
+*.pkl
+*.json
+
+# Logs
+logs/
+*.log
+mlruns/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+*.env
+venv/
+env/
+.conda/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
